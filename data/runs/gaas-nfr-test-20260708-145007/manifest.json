@@ -1,0 +1,32 @@
+{
+  "run_id": "gaas-nfr-test-20260708-145007",
+  "started_at": "2026-07-08T09:20:07.447460+00:00",
+  "finished_at": "2026-07-08T09:24:31.478683+00:00",
+  "mode": "single",
+  "target": {
+    "base_url": "http://manage.rdpenggdev03.riversand-dataplatform.com:8080/cx360dev03/api2/grmappservice/processgrm",
+    "tenant": "cx360dev03",
+    "entity_type": "synsourceaccount"
+  },
+  "input": {
+    "source_type": "entities",
+    "source_file": "data/entities.json",
+    "ids_consumed": 500
+  },
+  "config": {
+    "concurrency": 10,
+    "requests": 500
+  },
+  "outcome": {
+    "num_requests": 500,
+    "errors": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 1.89,
+    "avg_ms": 5199.47,
+    "min_ms": 1322.17,
+    "max_ms": 10722.41,
+    "p50_ms": 4989.53,
+    "p95_ms": 8698.84,
+    "p99_ms": 9881.97
+  }
+}
